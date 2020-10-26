@@ -1,13 +1,13 @@
 # ACE GATES
 
-Automatic Gates for SAMP/open.mp , more efficeint than anyother automatic gates
+Automatic Gates for SAMP/open.mp , more efficient than another automatic gates
 
 ## Features
 
 - Only ***Streamer*** plugin required.
 - No ***timers*** or complex looping.
 - ***OnPlayerRequestGate()*** called only time after player requests gate, not after every second if player is near gate.
-- Personalisbale for ***players***, ***interirors*** and ***Virtual worlds***.
+- Personalize for ***players***, ***interiors*** and ***Virtual worlds***.
 - fast and efficient
 -  ***Open Source***
 
@@ -18,20 +18,20 @@ Just paste `aGates.inc` in "pawno\includes" and add ***#include <agates>***
 ### CreateGate(modelid, worldid, interiorid, playerid, bool:autoOpen, Float:speed) 
 Create Automatic gate and returns the id of gate
 
-| parameters | specidies |
+| parameters | specifies |
 |------------|-----------|
 |modelid|model id of object to be sued as gate|
 |worldid|The Virtual World id where gates is to be created (-1 for all)|
 |interiorid|The interior id where gates is to be created (-1 for all)|
 |playerid|The playerid id for which gates is to be created (-1 for all)|
-|autoOpen|If true then gate will be opend automatically , else ***OnPlayerRequestGate*** will be called|
+|autoOpen|If true then gate will be opens automatically , else ***OnPlayerRequestGate*** will be called|
 |speed|Speed of opening nad closing gates|
-***Returns*** : gateid , gateid will be used in futher functions and callbacks
+***Returns*** : gateid , gateid will be used in further functions and callbacks
 
 
 ### ConfigOpenState(gateid, x, y, z, rx, ry, rz)
 Set position and rotation of gate when it will be open
-| parameters | specidies |
+| parameters | specifies |
 |-----------|------------|
 |gateid|id of gate whose Open Sate is to be set|
 |x|x coordinate of gate when open|
@@ -40,13 +40,13 @@ Set position and rotation of gate when it will be open
 |rx|x rotation of gate when open|
 |ry|y rotation of gate when open|
 |rz|z rotation of gate when open|
-***Returns*** : 1 if sucess else not
+***Returns*** : 1 if success else not
 
 ### ConfigCloseState(gateid, x, y, z, rx, ry, rz)
 
 Set position and rotation of gate when it will be closed, gate will be orginally closed
 
-| parameters | specidies |
+| parameters | specifies |
 |-----------|------------|
 |gateid|id of gate whose closed Sate is to be set|
 |x|x coordinate of gate when closed|
@@ -55,13 +55,13 @@ Set position and rotation of gate when it will be closed, gate will be orginally
 |rx|x rotation of gate when closed|
 |ry|y rotation of gate when closed|
 |rz|z rotation of gate when closed|
-***Returns*** : 1 if sucess else not
+***Returns*** : 1 if success else not
 (note:gate will be created only after this function)
 
 ### SetGateTarget(gateid, x, y, r)
-Set Triger point and radius
+Set Trigger point and radius
 
-| parameters | specidies |
+| parameters | specifies |
 |-----------|------------|
 |x|x coordinate of gate to trigger|
 |y|y coordinate of gate to trigger|
@@ -82,7 +82,7 @@ Close the gate
 ***Returns*** 1 if gateid is valid, otherwise
 
 ### DestryoGate(gateid)
-dedstroys the gate
+destroys the gate
 
 ## Defines
 
@@ -107,7 +107,7 @@ return 0 will make to close
 (note: not called when Auto is true)
 
 ### OnGateOpen(gateid)
-Called when gate is opend
+Called when gate is open
 
 ### OnGateClose(gateid)
 Called when gate is closed
@@ -150,7 +150,7 @@ forward MakeCloseGate(gateid);
 public MakeCloseGate(gateid)
 {
 	CloseGate(gateid);	// close gate
-	reutnr 1;
+	return 1;
 }
 
 ```
