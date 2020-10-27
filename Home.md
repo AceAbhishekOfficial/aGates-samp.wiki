@@ -141,7 +141,7 @@ public OnGameModeInit()
 forward OnPlayerRequestGate(playerid, gateid);
 public OnPlayerRequestGate(playerid, gateid)
 {
-	if(gateid == Streetgate && GetPlayerTeam(playerid)==TEAM_COP)
+	if(gateid == CopGate && GetPlayerTeam(playerid)==TEAM_COP)
 	{
 		
 		 return 1;
