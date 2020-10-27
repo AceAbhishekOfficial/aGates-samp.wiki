@@ -29,7 +29,7 @@ Create Automatic gate and returns the id of gate
 ***Returns*** : gateid , gateid will be used in further functions and callbacks
 
 
-### ConfigOpenState(gateid, x, y, z, rx, ry, rz)
+### ConfigOpenState(gateid, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz)
 Set position and rotation of gate when it will be open
 | parameters | specifies |
 |-----------|------------|
@@ -42,7 +42,7 @@ Set position and rotation of gate when it will be open
 |rz|z rotation of gate when open|
 ***Returns*** : 1 if success else not
 
-### ConfigCloseState(gateid, x, y, z, rx, ry, rz)
+### ConfigCloseState(gateid, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz)
 
 Set position and rotation of gate when it will be closed, gate will be orginally closed
 
@@ -58,7 +58,7 @@ Set position and rotation of gate when it will be closed, gate will be orginally
 ***Returns*** : 1 if success else not
 (note:gate will be created only after this function)
 
-### SetGateTarget(gateid, x, y, r)
+### SetGateTarget(gateid, Float:x, Float:y, Float:r)
 Set Trigger point and radius
 
 | parameters | specifies |
