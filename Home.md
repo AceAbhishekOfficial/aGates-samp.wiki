@@ -26,6 +26,8 @@ Create Automatic gate and returns the id of gate
 |playerid|The playerid id for which gates is to be created (-1 for all)|
 |autoOpen|If true then gate will be opens automatically , else ***OnPlayerRequestGate*** will be called|
 |speed|Speed of opening nad closing gates|
+
+
 ***Returns*** : gateid , gateid will be used in further functions and callbacks
 
 
@@ -40,6 +42,8 @@ Set position and rotation of gate when it will be open
 |rx|x rotation of gate when open|
 |ry|y rotation of gate when open|
 |rz|z rotation of gate when open|
+
+
 ***Returns*** : 1 if success else not
 
 ### ConfigCloseState(gateid, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz)
@@ -55,6 +59,8 @@ Set position and rotation of gate when it will be closed, gate will be orginally
 |rx|x rotation of gate when closed|
 |ry|y rotation of gate when closed|
 |rz|z rotation of gate when closed|
+
+
 ***Returns*** : 1 if success else not
 (note:gate will be created only after this function)
 
@@ -86,13 +92,13 @@ destroys the gate
 
 ## Defines
 
-#define MAX_GATES 100
-#define GATE_STATUS_CLOSED 0
-#define GATE_STATUS_OPEN 1
-#define GATE_STATUS_OPENING 2
-#define GATE_STATUS_CLOSING 4
-#define GATE_STATUS_DEV -1
-#define GATE_STATUS_NOTCREATED -2
+- #define MAX_GATES 100
+- #define GATE_STATUS_CLOSED 0
+- #define GATE_STATUS_OPEN 1
+- #define GATE_STATUS_OPENING 2
+- #define GATE_STATUS_CLOSING 4
+- #define GATE_STATUS_DEV -1
+- #define GATE_STATUS_NOTCREATED -2
 
 ## Callbacks
 
