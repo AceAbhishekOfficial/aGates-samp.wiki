@@ -131,8 +131,8 @@ public OnGameModeInit()
 	//other stuff
 
 	CopGate = CreateGate(19912,-1,-1,-1,false, 10.0);
-	ConfigOpenState(CopGate, 1592.6243, -1637.7130, 15.1031 , 0.0,0.0,0.0 );
-	ConfigCloseState(CopGate, 1603.9211, -1637.7130, 15.1031, 0.0,0.0,0.0);
+	ConfigCloseState(CopGate, 1592.6243, -1637.7130, 15.1031 , 0.0,0.0,0.0 );
+	ConfigOpenState(CopGate, 1603.9211, -1637.7130, 15.1031, 0.0,0.0,0.0);
 	SetGateTarget(CopGate, 1587.9806, -1637.1218, , 10.6999);
 		
 	//other stuff
@@ -143,10 +143,10 @@ public OnPlayerRequestGate(playerid, gateid)
 {
 	if(gateid == CopGate && GetPlayerTeam(playerid)==TEAM_COP)
 	{
-		
+		 SetTimerEx("MakeCloseGate",3000,false,"i",gateid); // timer to close gate after 3 seconds
 		 return 1;
 	}
-	SetTimerEx("MakeCloseGate",3000,false,"i",gateid); // timer to close gate after 3 seconds
+	
 	return 0;
 	
 	
