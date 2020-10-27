@@ -1,4 +1,4 @@
-# ACE GATES
+# aGates
 
 Automatic Gates for SAMP/open.mp , more efficient than another automatic gates
 
